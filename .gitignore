@@ -1,0 +1,5 @@
+.env
+cookies.txt
+downloads_vault/
+__pycache__/
+*.pyc
